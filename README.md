@@ -58,7 +58,10 @@ These results suggest that classification ML models can be used to model the imm
 
 
 ## Reproduction
-First install all dependencies in `requirements.txt`. Using data/README.md, download the raw data and put the files into data/raw. Then, run the `run.py` to reproduce all results and figures. 
+First install all dependencies in `requirements.txt`. Using data/README.md, download the raw data and put the files into data/raw. To reproduce all results and figures: 
+```bash
+python run.py
+```
 
 ## References
 Meyer, H. V., Dasgupta, S., Banerjee, A., Lin, Y., Prabakar, R. K., Chapin, S. R., Kingsford, C., & Navlakha, S. (2026). Central T cell tolerance from sparse peptide sampling. Science Advances, 12(34), Article eaeg8240. https://doi.org/10.1126/sciadv.aeg8240
