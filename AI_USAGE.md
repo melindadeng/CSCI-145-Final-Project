@@ -1,3 +1,3 @@
 # AI usage
 
-I used AI to execute all the coding portions of this project. 
+I used Codex to write/implement and debug the code, as well as to make sure the figures looked nice. I also used AI for debugging and formatting help to make sure I had all the autograder requirements. 
