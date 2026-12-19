@@ -57,8 +57,8 @@ The figure above shows the confusion matrices for the logistic regression model 
 These results suggest that classification ML models can be used to model the immune system's T-cell negative selection process. However, as the confusion matrices suggest, the results are very dependent on the training data itself. Further, the data split does not matter as much as it did for the distribution analysis that I conducted earlier in this project. Also, the neural networks performed comparably to the logistic regression model, even though it can learn more through its nonlinearities, which is something to potentially investigate further. 
 
 
+## Reproduction
+First install all dependencies in `requirements.txt`. Using data/README.md, download the raw data and put the files into data/raw. Then, run the `run.py` to reproduce all results and figures. 
+
 ## References
 Meyer, H. V., Dasgupta, S., Banerjee, A., Lin, Y., Prabakar, R. K., Chapin, S. R., Kingsford, C., & Navlakha, S. (2026). Central T cell tolerance from sparse peptide sampling. Science Advances, 12(34), Article eaeg8240. https://doi.org/10.1126/sciadv.aeg8240
-
-## AI Usage
-I used AI to execute all the coding portions of this project. 
