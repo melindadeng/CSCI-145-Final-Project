@@ -1,0 +1,10 @@
+# Local inputs, cached data and experiment tables
+/data/*
+!/data/README.md
+
+# Python and local tooling
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+/.github/modernize/.runtime/

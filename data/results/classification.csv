@@ -1,0 +1,3 @@
+split,model,tn,fp,fn,tp,macro_f1
+iid,logistic,65,113,28,1294,0.7140187598284924
+shift,logistic,77,138,20,1265,0.7174049908424909
